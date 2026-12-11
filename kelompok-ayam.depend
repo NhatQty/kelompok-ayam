@@ -1,0 +1,37 @@
+# depslib dependency file v1.0
+1796988505 source:d:\kelompok-ayam\game.cpp
+	<iostream>
+	<cstdlib>
+	"game.h"
+
+1796988505 d:\kelompok-ayam\game.h
+	"types.h"
+	"queue.h"
+
+1796987943 d:\kelompok-ayam\types.h
+	<string>
+
+1796988517 d:\kelompok-ayam\queue.h
+	"types.h"
+
+1796987943 source:d:\kelompok-ayam\graph.cpp
+	<iostream>
+	<climits>
+	"graph.h"
+	"game.h"
+
+1796988054 d:\kelompok-ayam\graph.h
+	"types.h"
+
+1796987943 source:d:\kelompok-ayam\main.cpp
+	<iostream>
+	<cstdlib>
+	<ctime>
+	"types.h"
+	"game.h"
+	"graph.h"
+
+1796988505 source:d:\kelompok-ayam\queue.cpp
+	<iostream>
+	"queue.h"
+
